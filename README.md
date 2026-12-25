@@ -1,6 +1,6 @@
 # Bem Marcada
 
-Páginas públicas do Bem Marcada, app de agenda para manicure e beleza.
+Páginas públicas da Bem Marcada, app de agenda para manicure e beleza.
 
 - Política de privacidade: https://gtopanotti.github.io/bem-marcada/privacidade/
 
